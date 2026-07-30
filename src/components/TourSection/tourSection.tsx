@@ -7,7 +7,7 @@ const destCardDetils2025 = [
   {
     badge: "Limit",
     cardNo: 1,
-    imgSrc: "/images/landingpage/2025CardImages/dCard1.png",
+    imgSrc: "/images/landingpage/2025CardImages/dcard1.png",
     heading: "WANDER ACROSS MEXICO",
     details:
       "Join our unique journey into the heart of Mexico! We'll dive into the rich history, flavorful cuisine, city and village life and vibrant cultures in a style you won't want to miss!",
@@ -19,7 +19,7 @@ const destCardDetils2025 = [
   {
     badge: "",
     cardNo: 3,
-    imgSrc: "/images/landingpage/2025CardImages/dCard2.png",
+    imgSrc: "/images/landingpage/2025CardImages/dcard2.png",
     heading: "WANDER TO VIETNAM",
     details:
       "Join our unique journey into the heart of Vietnam! We'll dive into the rich history, flavorful cuisine, city and village life and vibrant cultures in a style you won't want to miss!",
@@ -31,7 +31,7 @@ const destCardDetils2025 = [
   {
     badge: "Sold",
     cardNo: 2,
-    imgSrc: "/images/landingpage/2025CardImages/dCard3.png",
+    imgSrc: "/images/landingpage/2025CardImages/dcard3.png",
     heading: "WANDER ACROSS Romania",
     details:
       "Join our unique journey into the heart of Romania! We'll dive into the rich history, flavorful cuisine, city and village life and vibrant cultures in a style you won't want to miss!",
