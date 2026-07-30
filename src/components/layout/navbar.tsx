@@ -54,7 +54,7 @@ export default function Navbar({ className = "" }: { className?: string }) {
       {/* Hamburger Toggle Button (Triggers on screens under 1200px / lg) */}
       <button
         onClick={toggleMenu}
-        className="lg:hidden flex flex-col justify-center items-center gap-[5px] absolute z-[95] top-5 right-5 cursor-pointer transition-transform  p-2.5 rounded-full backdrop-blur-md"
+        className={`lg:hidden flex flex-col justify-center items-center gap-[5px] ${isOpen ? "fixed" : "absolute"} z-[95] top-5 right-5 cursor-pointer transition-transform  p-2.5 rounded-full backdrop-blur-md bg-transparent`}
         aria-label="Open menu"
       >
         <span
@@ -96,7 +96,7 @@ export default function Navbar({ className = "" }: { className?: string }) {
               key={href}
               href={href}
               onClick={closeMenu}
-              className="text-white text-lg font-medium uppercase py-2 border-b border-white/10 hover:text-[#E9482B] transition-colors"
+              className="text-white text-lg font-medium uppercase py-2 border-b border-white/10 last:border-b-0 hover:text-[#E9482B] transition-colors"
             >
               {label}
             </Link>
