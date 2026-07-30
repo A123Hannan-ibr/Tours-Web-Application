@@ -112,7 +112,6 @@ export default function HeroSection() {
       </div>
 
       {/* Sustainable and Responsible travel - images ovelarying pland and globe  */}
-      {/* Sustainable and Responsible travel - images overlaying plane and globe */}
       <div className="bg-[linear-gradient(180deg,#1E365C_0%,#1E365C_84.5%,rgba(30,54,92,0.94)_100%)] pt-8 sm:pt-12 2xl:pt-[52px] relative flex flex-col-reverse 2xl:flex-row overflow-hidden 2xl:overflow-visible">
         {/* Text Content Block */}
         <div className="pt-6 sm:pt-10 2xl:pt-[102px] px-6 sm:px-12 md:px-20 2xl:px-0 2xl:pl-[208px] flex flex-col items-center 2xl:items-start text-center 2xl:text-left justify-start pb-16 sm:pb-24 2xl:pb-[122px] z-10">
@@ -163,11 +162,11 @@ export default function HeroSection() {
         </div>
 
         {/* Visual Components Section */}
-        <div className="relative w-full 2xl:w-auto 2xl:static flex justify-center items-center pt-8 2xl:pt-0 px-4 sm:px-8 2xl:px-0 overflow-visible">
+        <div className="relative w-full 2xl:w-auto 2xl:static flex justify-center items-center pt-8 2xl:pt-0 px-4 sm:px-8 2xl:px-0">
           {/* Aspect-Ratio Container Box for <2xl screens */}
-          <div className="relative w-full max-w-[340px] sm:max-w-[500px] md:max-w-[620px] aspect-[705/609] 2xl:max-w-none 2xl:w-auto 2xl:h-auto 2xl:aspect-none 2xl:static">
+          <div className="relative w-full max-w-[480px] sm:max-w-[580px] md:max-w-[650px] aspect-[705/609] 2xl:max-w-none 2xl:w-auto 2xl:h-auto 2xl:aspect-none 2xl:static">
             {/* Card Under */}
-            <div className="absolute left-1/2 top-[22%] w-[70%] h-[58%] -translate-x-1/2 rounded-[16px] sm:left-[18.30%] sm:top-[27.09%] sm:w-[42.41%] sm:h-[72.91%] 2xl:left-[1117px] 2xl:top-[212px] 2xl:w-[299px] 2xl:h-[444px] sm:rounded-[24px] border border-[#FFFFFF99] overflow-hidden shadow-[-30px_30px_60px_0px_#0000001A] z-10 2xl:z-auto">
+            <div className="absolute left-[18.30%] top-[27.09%] w-[42.41%] h-[72.91%] 2xl:left-[1117px] 2xl:top-[212px] 2xl:w-[299px] 2xl:h-[444px] rounded-[16px] sm:rounded-[24px] border border-[#FFFFFF99] overflow-hidden shadow-[-30px_30px_60px_0px_#0000001A] z-10 2xl:z-auto">
               <Image
                 src="/images/landingpage/cardImageUnder.jpg"
                 alt="underImage"
@@ -177,7 +176,7 @@ export default function HeroSection() {
             </div>
 
             {/* Card Up */}
-            <div className="absolute left-1/2 top-[0%] w-[82%] h-[72%] -translate-x-1/2 aspect-[299/444] rounded-[16px] sm:left-[57.59%] sm:top-[8.37%] sm:w-[42.41%] sm:h-[72.91%] 2xl:left-[1394px] 2xl:top-[98px] 2xl:w-[299px] 2xl:h-[444px] overflow-hidden border border-[#FFFFFF99] sm:rounded-[24px] shadow-[-40px_30px_60px_0px_#00000066] z-20 2xl:z-auto">
+            <div className="absolute left-[57.59%] top-[8.37%] w-[42.41%] h-[72.91%] 2xl:left-[1394px] 2xl:top-[98px] 2xl:w-[299px] 2xl:h-[444px] aspect-[299/444] overflow-hidden border border-[#FFFFFF99] rounded-[16px] sm:rounded-[24px] shadow-[-40px_30px_60px_0px_#00000066] z-20 2xl:z-auto">
               <Image
                 src="/images/landingpage/cardImageUp.jpg"
                 fill
@@ -187,17 +186,17 @@ export default function HeroSection() {
             </div>
 
             {/* DashLine SVG */}
-            <div className="absolute left-[6%] top-[12.62%] w-[48%] sm:left-0 sm:w-[35.31%] 2xl:left-[988px] 2xl:top-[125.84px] 2xl:w-auto 2xl:h-auto z-0 pointer-events-none">
+            <div className="absolute left-0 top-[12.62%] w-[35.31%] 2xl:w-auto 2xl:h-auto 2xl:left-[988px] 2xl:top-[125.84px] z-0 pointer-events-none">
               <DashLine />
             </div>
 
             {/* Plane SVG */}
-            <div className="absolute left-[28%] top-[6%] w-[14%] sm:left-[37.68%] sm:top-[8.37%] sm:w-[9.36%] 2xl:left-[1253.65px] 2xl:top-[99px] 2xl:w-auto 2xl:h-auto z-30 pointer-events-none">
+            <div className="absolute left-[37.68%] top-[8.37%] w-[9.36%] 2xl:w-auto 2xl:h-auto 2xl:left-[1253.65px] 2xl:top-[99px] z-30 pointer-events-none">
               <PlaneSvg />
             </div>
 
             {/* Globe SVG */}
-            <div className="absolute left-[55%] top-[0%] w-[28%] sm:left-[50.78%] sm:w-[22.70%] 2xl:left-[1346px] 2xl:top-[48px] 2xl:w-auto 2xl:h-auto z-30 pointer-events-none">
+            <div className="absolute left-[50.78%] top-0 w-[22.70%] 2xl:w-auto 2xl:h-auto 2xl:left-[1346px] 2xl:top-[48px] z-30 pointer-events-none">
               <GlobeSvg />
             </div>
           </div>

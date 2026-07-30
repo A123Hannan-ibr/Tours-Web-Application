@@ -136,7 +136,7 @@ export default function TourSection({ year }: { year?: string }) {
               duration={duration}
               buttontext={buttontext}
             />
-          )
+          ),
         )}
       </div>
     </>
