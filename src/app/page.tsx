@@ -163,7 +163,6 @@ export default function HeroSection() {
 
         {/* Visual Components Section */}
         <div className="relative w-full 2xl:w-auto 2xl:static flex justify-center items-center pt-8 2xl:pt-0 px-4 sm:px-8 2xl:px-0">
-          {/* Aspect-Ratio Container Box for <2xl screens */}
           <div className="relative w-full max-w-[480px] sm:max-w-[580px] md:max-w-[650px] aspect-[705/609] 2xl:max-w-none 2xl:w-auto 2xl:h-auto 2xl:aspect-none 2xl:static">
             {/* Card Under */}
             <div className="absolute left-[18.30%] top-[27.09%] w-[42.41%] h-[72.91%] 2xl:left-[1117px] 2xl:top-[212px] 2xl:w-[299px] 2xl:h-[444px] rounded-[16px] sm:rounded-[24px] border border-[#FFFFFF99] overflow-hidden shadow-[-30px_30px_60px_0px_#0000001A] z-10 2xl:z-auto">
@@ -186,23 +185,22 @@ export default function HeroSection() {
             </div>
 
             {/* DashLine SVG */}
-            <div className="absolute left-0 top-[12.62%] w-[35.31%] 2xl:w-auto 2xl:h-auto 2xl:left-[988px] 2xl:top-[125.84px] z-0 pointer-events-none">
+            <div className="absolute left-0 top-[12.62%] w-[35.31%] 2xl:w-auto 2xl:h-auto 2xl:left-[988px] 2xl:top-[125.84px] z-0 pointer-events-none [&_svg]:!w-full [&_svg]:!h-auto 2xl:[&_svg]:!w-auto 2xl:[&_svg]:!h-auto">
               <DashLine />
             </div>
 
             {/* Plane SVG */}
-            <div className="absolute left-[37.68%] top-[8.37%] w-[9.36%] 2xl:w-auto 2xl:h-auto 2xl:left-[1253.65px] 2xl:top-[99px] z-30 pointer-events-none">
+            <div className="absolute left-[37.68%] top-[8.37%] w-[9.36%] 2xl:w-auto 2xl:h-auto 2xl:left-[1253.65px] 2xl:top-[99px] z-30 pointer-events-none [&_svg]:!w-full [&_svg]:!h-auto 2xl:[&_svg]:!w-auto 2xl:[&_svg]:!h-auto">
               <PlaneSvg />
             </div>
 
             {/* Globe SVG */}
-            <div className="absolute left-[50.78%] top-0 w-[22.70%] 2xl:w-auto 2xl:h-auto 2xl:left-[1346px] 2xl:top-[48px] z-30 pointer-events-none">
+            <div className="absolute left-[50.78%] top-0 w-[22.70%] 2xl:w-auto 2xl:h-auto 2xl:left-[1346px] 2xl:top-[48px] z-30 pointer-events-none [&_svg]:!w-full [&_svg]:!h-auto 2xl:[&_svg]:!w-auto 2xl:[&_svg]:!h-auto">
               <GlobeSvg />
             </div>
           </div>
         </div>
       </div>
-
       <div className="relative w-full overflow-hidden px-4 sm:px-8 md:px-12 lg:px-16 2xl:px-0 2xl:pl-[207px] 2xl:pr-[207px] pt-12 sm:pt-20 md:pt-28 lg:pt-36 2xl:pt-[200px]">
         {/* Underlay Gradient */}
         <div className="h-[200px] sm:h-[260px] 2xl:h-[309px] absolute inset-0 bg-[linear-gradient(180deg,rgba(30,54,92,0.94)_0%,rgba(30,54,92,0.85)_22%,rgba(30,54,92,0.67)_41%,rgba(30,54,92,0.26)_66%,rgba(30,54,92,0)_88%)] pointer-events-none" />
